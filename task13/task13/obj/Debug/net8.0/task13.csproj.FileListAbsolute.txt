@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\codes\cs\cst21.12.25\task13\task13\bin\Debug\net8.0\task13.exe
+C:\Users\user\Desktop\codes\cs\cst21.12.25\task13\task13\bin\Debug\net8.0\task13.deps.json
+C:\Users\user\Desktop\codes\cs\cst21.12.25\task13\task13\bin\Debug\net8.0\task13.runtimeconfig.json
+C:\Users\user\Desktop\codes\cs\cst21.12.25\task13\task13\bin\Debug\net8.0\task13.dll
+C:\Users\user\Desktop\codes\cs\cst21.12.25\task13\task13\bin\Debug\net8.0\task13.pdb
+C:\Users\user\Desktop\codes\cs\cst21.12.25\task13\task13\obj\Debug\net8.0\task13.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\codes\cs\cst21.12.25\task13\task13\obj\Debug\net8.0\task13.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\codes\cs\cst21.12.25\task13\task13\obj\Debug\net8.0\task13.AssemblyInfo.cs
+C:\Users\user\Desktop\codes\cs\cst21.12.25\task13\task13\obj\Debug\net8.0\task13.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\codes\cs\cst21.12.25\task13\task13\obj\Debug\net8.0\task13.dll
+C:\Users\user\Desktop\codes\cs\cst21.12.25\task13\task13\obj\Debug\net8.0\refint\task13.dll
+C:\Users\user\Desktop\codes\cs\cst21.12.25\task13\task13\obj\Debug\net8.0\task13.pdb
+C:\Users\user\Desktop\codes\cs\cst21.12.25\task13\task13\obj\Debug\net8.0\task13.genruntimeconfig.cache
+C:\Users\user\Desktop\codes\cs\cst21.12.25\task13\task13\obj\Debug\net8.0\ref\task13.dll
